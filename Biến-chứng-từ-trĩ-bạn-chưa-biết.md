@@ -1,16 +1,17 @@
-nữ giới do kết cấu sinh lí đặc biệtkhi mắc bệnh trĩ vào thời đoạn trầm trọng của trĩ dẫn tới chảy máu thường dễ bị viêm nhiễm phụ khoa.  Ảnh hưởng nặng nề nhất là trong thời kỳ mang thai và sau lúc sinh con, buộc phải trước lúc mang thai cần có các biện pháp phòng tránh, cảnh giác các nguy cơ dẫn đến bệnh.
+Nữ giới do kết cấu sinh lí đặc biệtkhi mắc bệnh trĩ vào thời đoạn trầm trọng của trĩ dẫn tới chảy máu thường dễ bị viêm nhiễm phụ khoa.  Ảnh hưởng nặng nề nhất là trong thời kỳ mang thai và sau lúc sinh con, buộc phải trước lúc mang thai cần có các biện pháp phòng tránh, cảnh giác các nguy cơ dẫn đến bệnh.
 Ngoài ra bệnh trĩ còn gây đảo lộn, dẫn tới ảnh hưởng tới đời sống tinh thần, và tâm lý người mắc bệnh.
 Bệnh trĩ mang lại những biến chứng nguy hiểm
-Bệnh trĩ theo các bác sĩ  có thể mang lại nguy hiểmtừ những biến chứng khôn lường nếu như không nhìn thấy kịp thời và điều trị kịp thời . Đau đớn cũng như chảy máu từ trĩ,dẫn tới mất máu nhiều dẫn tới cho bản thân người bệnh thiếu máu trầm trọng, dẫn tới nguy hiểmtính mạng cho bản thân người bệnh .
+Bệnh trĩ theo các bác sĩ **[phòng khám đa khoa nguyễn trãi](http://tribenhtrihcm.com/phong-kham-da-khoa-nguyen-trai-dia-chi-chua-tri-hang-dau-tphcm.html)** có thể mang lại nguy hiểm từ những biến chứng khôn lường nếu như không nhìn thấy kịp thời và điều trị kịp thời . Đau đớn cũng như chảy máu từ trĩ,dẫn tới mất máu nhiều dẫn tới cho bản thân người bệnh thiếu máu trầm trọng, dẫn tới nguy hiểmtính mạng cho bản thân người bệnh .
 
-
-[CENTER][IMG]http://phongkhamdakhoanguyentrai.vn/upload/hinhanh/HINH-CO-SO-DT/APXE-HAU-MON/vi-tri-cac-o-apxe.jpg[/IMG][/CENTER]
+![](http://phongkhamdakhoanguyentrai.vn/upload/hinhanh/HINH-CO-SO-DT/APXE-HAU-MON/vi-tri-cac-o-apxe.jpg)
  
 lúc búi trĩ lòi ra bên ngoài quá lâu có thể gây chảy máu gây rách nứt ở hậu môn , dần dần có thể gây ra người bệnh bị nhiễm trùng máu, dẫn tới viêm nhiễm, mưng mủ tại vùng hậu môn , dẫn đến cho việc trị bệnh   gặp khó khăn.
 Mức độ nghiêm trọng mà bệnh trĩ mang lại nguy hiểm là ung thư trực tràng nếu không được chữa trị từ kịp thời .
 căn nguyên gây bệnh trĩ chủ yếu là do chứng táo bón dẫn đến phải . trường hợp táo bón kéo dài khiến áp lực lòng ở vùng hậu môn tăng cao, các tĩnh mạch to cũng như dãn ra dẫn đến bệnh trĩ. Ngoài ra, bệnh trĩ còn do những lí do hình thành như: ngồi, đứng quá lâu trong thời gian dài, lao động nặng nhọc, ngồi đại tiện lâu, quan hệ tình dục “cửa sau”, quan hệ tình dục quá độ, đàn bà trong thời kỳ sinh đẻ, những người mắc bệnh béo phì, …
 
-[CENTER][IMG]http://phongkhamdakhoanguyentrai.vn/upload/hinhanh/benh-tri/doi-ngu-bac-si-phu-khoa-chua-viem-phu-khoa-tot-nhat-tai-tphcm.jpg[/IMG][/CENTER]
+>>> Tìm hiểu về bệnh trĩ, bạn cần biết những thông tin chính xác, đọc thêm : **[http://giuginsuckhoemoingay.blogspot.com/2017/02/phong-kham-khoa-nguyen-trai-dia-chi-cham-soc-suc-khoe-uy-tin.html](http://giuginsuckhoemoingay.blogspot.com/2017/02/phong-kham-khoa-nguyen-trai-dia-chi-cham-soc-suc-khoe-uy-tin.html)**
+
+![](http://phongkhamdakhoanguyentrai.vn/upload/hinhanh/benh-tri/doi-ngu-bac-si-phu-khoa-chua-viem-phu-khoa-tot-nhat-tai-tphcm.jpg)
  
 Bệnh trĩ không chỉ dẫn tới phiền toái cho người bệnh trong cuộc sống hàng ngày, mà còn có thể dẫn tới những biến chứng nguy hiểm, ảnh hưởng tới sức khỏe, thậm chí có khả năng đe dọa tính mạng người bệnh nếu như không được chữa bệnh kịp thời . Bởi vậy, ngay lúc có những biểu hiện của bệnh trĩ thì bản thân người bệnh bắt buộc chủ động khám và điều chữa bệnh trĩ càng nhanh chóng càng tốt.
 Người mắc bệnh trĩ buộc phải đặc biệt quan tâm tới tư thế ngồi vệ sinh đúng để tránh dẫn đến bệnh trở nên trầm trọng hơn. Bệnh trĩ dẫn đến cảnh giác khó chịu, đau đớn tại vùng hậu môn cho bản thân người bệnh , dẫn đến suy giảm trầm trọng chất lượng cuộc sống.
@@ -27,7 +28,7 @@ Với những người đang mắc bệnh trĩ, bác sĩ chuyên khoa khuyến c
 Dù mắc bệnh trĩ nội hay trĩ ngoại thì tư thế ngồi xổm vẫn là tốt nhất. nếu bạn sử dụng hố xí bệt thì giải pháp dành cho bạn là:
 Kê một chiếc ghế dưới chân khi ngồi
 Ngồi nghiêng về phía trước một góc 45 độ.
- >>> Lời khuyên hữu ích từ các chuyên gia ****[phong kham da khoa nguyen trai](http://phongkhamdakhoanguyentrai.com/)**** dành cho bạn. 
+ >>> Lời khuyên hữu ích từ các chuyên gia **[phong kham da khoa nguyen trai](http://phongkhamdakhoanguyentrai.com/)** dành cho bạn. 
 
 [CENTER][IMG]http://phongkhamdakhoanguyentrai.vn/upload/hinhanh/benh-tri/di-cau-ra-mau-la-benh-tri-hon-hop.jpg[/IMG][/CENTER]
  
