@@ -30,7 +30,7 @@ Kê một chiếc ghế dưới chân khi ngồi
 Ngồi nghiêng về phía trước một góc 45 độ.
  >>> Lời khuyên hữu ích từ các chuyên gia **[phong kham da khoa nguyen trai](http://phongkhamdakhoanguyentrai.com/)** dành cho bạn. 
 
-[CENTER][IMG]http://phongkhamdakhoanguyentrai.vn/upload/hinhanh/benh-tri/di-cau-ra-mau-la-benh-tri-hon-hop.jpg[/IMG][/CENTER]
+![](http://phongkhamdakhoanguyentrai.vn/upload/hinhanh/benh-tri/di-cau-ra-mau-la-benh-tri-hon-hop.jpg)
  
 Hai cách này có thể mô phỏng tư thế giống khi ngồi xổm. khi bạn đặt chân lên một vật cao khoảng 20cm, song song gập người về phía trước lúc ngồi vệ sinh thì hệ tiêu hóa sẽ có một lực đẩy tự nhiên giúp thân thể không cần gắng sức. Nhờ đó, bản thân người bệnh rút ngắn được thời gian đi vệ sinh.
 Người mắc bệnh trĩ có thể đau vùng hậu môn , khó đại tiện, do đó việc đi vệ sinh trở thành nỗi lo của họ. Nhiều người vì vậy mà ngại đi vệ sinh, dẫn đến táo bón, bệnh càng ngày càng xấu đi . Với tư thế vệ sinh này, bản thân người bệnh sẽ dễ đại tiện hơn, tránh ngồi lâu, rặn quá sức, tránh tạo áp lực ở phần bụng dưới và ở vùng hậu môn . Đây là bí quyết giúp hỗ trợ bản thân người bệnh điều trị trĩ hiệu quả hơn.
